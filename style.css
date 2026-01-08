@@ -1,0 +1,289 @@
+
+* {
+  margin: 0;
+  padding: 0;
+
+}
+
+body {
+  font-family: "poppins", sans-serif;
+  line-height: 2.0;
+  color: black;
+  background: white;
+}
+
+body.dark-mode {
+  background-color: black;
+  color: black;
+}
+
+header {
+  background: white;
+  padding: 10px;
+  box-shadow: 3px 3px 5px rgb(16, 159, 207);
+  top: 0;
+  position: sticky;
+}
+
+body.dark-mode header,
+body.dark-mode .nav-links a{
+  background-color: black;
+  color: white;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: bold;
+  color: rgb(16, 159, 207);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  padding-right: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  transition: color 0.5s;
+}
+
+.nav-links a:hover {
+  color: rgb(16, 159, 207);
+  ;
+}
+
+.home-section {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 150px;
+  background-color: white;
+
+}
+body.dark-mode .home-section
+{
+  background-color: black;
+  color: white;
+}
+
+
+.home-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+
+}
+
+.home-content h1 span {
+  color: rgb(16, 159, 207);
+}
+
+.home-content p {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  margin-right: 80px;
+}
+
+.btn,
+.btn-outline {
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+
+}
+
+.btn {
+  margin-top: 40px;
+  background: rgb(16, 159, 207);
+  color: white;
+}
+
+.btn:hover {
+  background: rgb(119, 208, 237);
+}
+
+.btn-outline {
+  border: 2px solid rgb(16, 159, 207);
+  color: white;
+}
+
+.btn-outline:hover {
+  background: rgb(16, 159, 207);
+  color: white;
+}
+
+.home-img img {
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid rgb(16, 159, 207);
+  margin-bottom: 40px;
+}
+
+
+.section {
+  padding: 60px 20px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.section p {
+  font-size: larger;
+}
+
+.section h2 {
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: black;
+
+}
+
+body.dark-mode .section p,
+body.dark-mode .section h2
+{
+  color: white;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.skill-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 2px 2px 6px rgb(16, 159, 207);
+  width: 250px;
+  text-align: center;
+}
+
+body.dark-mode .skill-card p{
+  color: black;
+}
+
+img {
+  width: 60px;
+  margin-bottom: 10px;
+}
+
+.projects-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 50px;
+}
+
+.project-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 6px rgb(16, 159, 207);
+}
+
+
+.project-card img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 0 auto 20px;
+}
+
+form input,
+form textarea {
+  margin: 10px 0;
+  padding: 12px;
+  border: 1px solid lightgrey;
+  border-radius: 8px;
+}
+
+form button {
+  background-color: rgb(16, 159, 207);
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: rgb(16, 159, 207);
+}
+
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+#clock {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bold;
+  font-size: 8px;
+  color: black;
+  background-color: rgb(68, 178, 217);
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3);
+  height: 100px;
+  width: 130px;
+  border-radius: 5px;
+  text-align: center;
+  padding: 10px;
+  display: inline-block;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#date {
+  font-size: 15px;
+  margin-top: 13px;
+  color: white;
+  position: relative;
+}
+
+
+.theme-toggle {
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px 20px;
+}
+
+.theme-toggle button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: rgb(16, 159, 207);
+  color: white;
+  font-weight: bold;
+}
+
+.theme-toggle button:hover {
+  background: rgb(119, 208, 237);
+}
+
